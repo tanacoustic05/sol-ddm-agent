@@ -1,11 +1,11 @@
 # Due-Diligence Memo: Bonk (BONK)
-_generated 2026-12-13T07:39:57+00:00 by SOL-DDM agent_
+_generated 2026-12-13T08:05:49+00:00 by SOL-DDM agent_
 
 ## Market (CoinGecko API)
 - price USD: 1.91e-06
-- market cap USD: 167766225
-- 24h volume USD: 10297952
-- ATH change %: -96.72148
+- market cap USD: 167736513
+- 24h volume USD: 10200326
+- ATH change %: -96.72752
 - sentiment up %: 100.0
 
 ## Solana on-chain
